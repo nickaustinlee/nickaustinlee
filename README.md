@@ -11,11 +11,10 @@ Building enterprise Data & AI platforms, semantic layers, and agentic engineerin
 | Project | What it does |
 | :--- | :--- |
 | [**`goodbye-rosetta`**](https://github.com/nickaustinlee/goodbye-rosetta) | **Apple Silicon Migration Buddy** — zero-dependency Python CLI (`plan → apply → cleanup → rollback → verify`) to audit, migrate, and clean up `x86_64` Homebrew, runtimes, and apps ahead of macOS 28. Hardened via adversarial multi-AI review and a 17-stage live AWS M1 Mac battery. |
-| [**`labelspark`**](https://github.com/nickaustinlee/labelspark) | Apache Spark ↔ Labelbox connector for bridging unstructured data and Databricks Lakehouse pipelines (work behind a Databricks/Labelbox integration patent). |
-| [**`ram_saver`**](https://github.com/nickaustinlee/ram_saver) | Lightweight macOS utility that trims idle, memory-heavy GUI processes under high memory pressure. |
-| [**`inflation_charting_tool`**](https://github.com/nickaustinlee/inflation_charting_tool) | Discounts historical or present CSV dollar series to any target date using live FRED CPI data. |
-| [**`buy_the_dip_strategy_simulator`**](https://github.com/nickaustinlee/buy_the_dip_strategy_simulator) | Quantitative simulator for comparing buy-the-dip investment strategies across historical returns. |
-| [**`kiro_steering_doc_wizard`**](https://github.com/nickaustinlee/kiro_steering_doc_wizard) | Python CLI wizard for generating structured AI coding-agent steering docs. |
+| [**`disk_inventory_and_merge`**](https://github.com/nickaustinlee/disk_inventory_and_merge) | **HAMMER** (*Hash-Aware Mapping, Merge, Examination & Reconciliation*) — macOS archival drive utility that inventories drives by SHA-256, builds immutable merge plans, runs drift-checking preflights, copies via `rsync` 3.x, and verifies destinations. |
+| [**`labelspark`**](https://github.com/nickaustinlee/labelspark) | Apache Spark ↔ Labelbox connector bridging unstructured data and Databricks Lakehouse pipelines (work behind a Databricks/Labelbox integration patent). |
+| [**`quick_tax_estimator`**](https://github.com/nickaustinlee/quick_tax_estimator) | Multi-state 2025–2026 federal, state, LTCG, and AMT stock-sale tax estimator driven by Tax Foundation bracket data (educational tool). |
+| [**`learn_top_1000_mandarin_words`**](https://github.com/nickaustinlee/learn_top_1000_mandarin_words) | Reproducible GenAI pipeline that builds clean HTML study guides for the top 1,000–3,000 most common Mandarin words ([live web guides](https://nickaustinlee.github.io/learn_top_1000_mandarin_words/ready_made_study_guides/mandarin_study_guide_0_1000.html)). |
 
 ---
 
