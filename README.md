@@ -1,79 +1,37 @@
-<div align="center">
+# Nick Lee
 
-# 👋 Hey there, I'm Nick Lee!
+**Applied AI & Data Systems · Product & Engineering** · Los Angeles, CA · [LinkedIn](https://www.linkedin.com/in/nickaustinlee/)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Data+%26+AI+Engineer;Problem+Solver;Large-Scale+Computing+Enthusiast;Always+Learning+Something+New" alt="Typing SVG" />
-
-</div>
+Building enterprise Data & AI platforms, semantic layers, and agentic engineering workflows at **Disney Experiences**. Previously architected real-time ML, unstructured-data, and lakehouse systems across **Tecton**, **Labelbox**, **Databricks**, **Adobe**, and **Xamarin**.
 
 ---
 
-## 🚀 About Me
+### Featured Projects
 
-```python
-class NickLee:
-    def __init__(self):
-        self.name = "Nick Lee"
-        self.role = "Data & AI Engineer"
-        self.passions = ["AI/ML", "Unstructured Data", "Large-Scale Computing"]
-        self.current_focus = "Building intelligent systems that scale"
-        self.fun_fact = "I turn coffee into algorithms ☕→🤖"
-    
-    def get_daily_routine(self):
-        return [
-            "☕ Coffee first, always",
-            "🧠 Solve complex data problems", 
-            "🔬 Experiment with new AI techniques",
-            "📚 Learn something new",
-            "🔄 Repeat"
-        ]
-```
-
-## 🏆 GitHub Overview
-
-<div align="center">
-
-<!-- GitHub Profile Summary Cards -->
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nickaustinlee&theme=tokyonight)
-
-</div>
+| Project | What it does |
+| :--- | :--- |
+| [**`goodbye-rosetta`**](https://github.com/nickaustinlee/goodbye-rosetta) | **Apple Silicon Migration Buddy** — zero-dependency Python CLI (`plan → apply → cleanup → rollback → verify`) to audit, migrate, and clean up `x86_64` Homebrew, runtimes, and apps ahead of macOS 28. Hardened via adversarial multi-AI review and a 17-stage live AWS M1 Mac battery. |
+| [**`labelspark`**](https://github.com/nickaustinlee/labelspark) | Apache Spark ↔ Labelbox connector for bridging unstructured data and Databricks Lakehouse pipelines (work behind a Databricks/Labelbox integration patent). |
+| [**`ram_saver`**](https://github.com/nickaustinlee/ram_saver) | Lightweight macOS utility that trims idle, memory-heavy GUI processes under high memory pressure. |
+| [**`inflation_charting_tool`**](https://github.com/nickaustinlee/inflation_charting_tool) | Discounts historical or present CSV dollar series to any target date using live FRED CPI data. |
+| [**`buy_the_dip_strategy_simulator`**](https://github.com/nickaustinlee/buy_the_dip_strategy_simulator) | Quantitative simulator for comparing buy-the-dip investment strategies across historical returns. |
+| [**`kiro_steering_doc_wizard`**](https://github.com/nickaustinlee/kiro_steering_doc_wizard) | Python CLI wizard for generating structured AI coding-agent steering docs. |
 
 ---
 
-## 📈 Contribution Graph
+### Focus Areas
 
-<div align="center">
-
-<!-- Primary activity graph -->
-[![Nick's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=nickaustinlee&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<!-- Alternative: Profile Summary Cards -->
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nickaustinlee&theme=tokyonight)
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nickaustinlee&theme=tokyonight)
-
-</div>
+- **Agentic AI & AI-Driven SDLC** — Adversarial multi-model review loops, MCP tooling, and rigorous verification harnesses for AI-assisted software engineering.
+- **Enterprise Data & Semantic Layers** — Secure data ingestion, unified semantic models for AI querying (Snowflake / Databricks / Spark), and governance at scale.
+- **Real-Time ML & Unstructured Data** — Feature pipelines, computer vision & LLM workflows, and productionizing unstructured datasets in the lakehouse.
+- **Pragmatic Developer Tooling** — Zero-dependency CLIs, macOS systems utilities, and reproducible automation.
 
 ---
 
-## 🎯 Current Focus
+### Background & Credentials
 
-- 🔬 **Research**: Advanced AI techniques for unstructured data processing
-- 🏗️ **Building**: Scalable ML pipelines and data infrastructure
-- 📚 **Learning**: Latest developments in LLMs and computer vision
-- 🤝 **Collaborating**: Open source AI/ML projects
+- **Education:** M.S. Computer Science, Georgia Institute of Technology · UC Berkeley College of Engineering
+- **Certifications:** AWS Certified Solutions Architect – Professional · AWS Certified Generative AI Developer – Professional · CompTIA Security+
+- **Recognition & IP:** Georgia Tech 40 Under 40 (2025) · Lead inventor on *System and Method for Productionizing Unstructured Data for AI and Analytics* · GitHub Arctic Code Vault Contributor
 
----
-
-## 📫 Let's Connect!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickaustinlee)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</div>
+<sub>Personal open-source projects and opinions here are my own.</sub>
